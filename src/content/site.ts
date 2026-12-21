@@ -13,6 +13,8 @@ export type SiteApp = {
   icon?: string
   /** Transparent stacked lockup for the card well when there is no screenshot yet. */
   mark?: { light: string; dark: string }
+  /** The app's own website, linked above the store lines. */
+  siteUrl?: string
   /** When set, the App Store chip becomes a link. */
   storeUrl?: string
   /** When set, the Google Play chip (shown for apps with Android in platforms) becomes a link. */
@@ -76,11 +78,12 @@ export const site = {
         'Pass the phone, or invite people nearby, and take turns picking songs',
         'Save mixes with Turns Pro. Listening stays on the device',
       ],
-      platforms: ['iOS', 'Android', 'Mac', 'visionOS'],
-      platformsSoon: ['Mac', 'visionOS'],
+      platforms: ['iOS', 'Mac', 'visionOS', 'Android'],
+      platformsSoon: ['Android'],
       accent: '#7ee0b8',
       screenshot: '/apps/turns.png',
       icon: '/apps/turns-icon.png',
+      siteUrl: 'https://turns.nu',
       storeUrl: 'https://apps.apple.com/us/app/turns-everyone-gets-a-song/id6779756400',
     },
     {

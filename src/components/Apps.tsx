@@ -100,6 +100,11 @@ function ScreenshotWell({ app }: { app: SiteApp }) {
 function StoreLinks({ app }: { app: SiteApp }) {
   return (
     <div className={styles.stores}>
+      {app.siteUrl ? (
+        <a className={styles.store} href={app.siteUrl} target="_blank" rel="noreferrer">
+          {app.name} website
+        </a>
+      ) : null}
       <StoreLine
         url={app.storeUrl}
         linkLabel={`${app.name} on the App Store`}
